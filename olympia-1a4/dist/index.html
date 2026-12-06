@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nghe Bé Mây chào lớp 1A4 và giới thiệu trò chơi Đường lên đỉnh Olympia.">
+  <title>Đường lên đỉnh Olympia · Lớp 1A4</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="nhip-loi-dan.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mountain" viewBox="0 0 24 24"><path d="m2 19 7-11 4 6 3-5 6 10H2Zm7-11 2-3 2 3m2-5v6m0-6h5l-2 2 2 2h-5"/></symbol>
+    <symbol id="play-icon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M8 4.9a1 1 0 0 0-1.5.9v12.4a1 1 0 0 0 1.5.9l10-6.2a1 1 0 0 0 0-1.8L8 4.9Z"/></symbol>
+    <symbol id="pause-icon" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol>
+  </svg>
+  <header class="topbar">
+    <span class="brand-icon" aria-hidden="true"><svg><use href="#mountain"/></svg></span>
+    <span>Lớp 1A4</span>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="mascot" role="img" aria-label="Bé Mây mặc đồng phục học sinh và vẫy tay">
+        <img class="mascot-body" src="be-may.webp" alt="">
+        <img class="mascot-mouth" src="be-may-mieng-khep.webp" alt="">
+        <img class="mascot-hand" src="be-may.webp" alt="">
+      </div>
+      <div class="hero-copy">
+        <span class="hero-label"><span aria-hidden="true">✦</span> Trò chơi lớp 1A4</span>
+        <h1 id="title">Đường lên đỉnh<br><em>Olympia</em></h1>
+        <p>Sẵn sàng chinh phục thử thách cùng lớp 1A4 nào!</p>
+        <button id="play" class="play" type="button" aria-label="Phát lời dẫn" title="Phát lời dẫn"><svg aria-hidden="true"><use href="#play-icon"/></svg></button>
+        <p id="play-error" class="play-error" role="status" hidden>Lời dẫn chưa phát được. Cô thử bấm lại nhé.</p>
+      </div>
+      <span class="character-label"><span class="character-dot" aria-hidden="true"></span> Bé Mây <span aria-hidden="true">👋</span></span>
+      <audio id="narration" src="loi-dan.mp3" preload="auto"></audio>
+    </section>
+  </main>
+</body>
+</html>
